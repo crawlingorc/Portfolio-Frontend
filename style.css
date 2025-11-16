@@ -1,0 +1,419 @@
+
+:root {
+    /* Criando variavéis de cores para facilitar a customização */
+    --cor-principal: #122881; 
+    --cor-secundaria: #1E90FF; 
+    --cor-fundo-secao: #1C1C52; 
+    --cor-texto-claro: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    color: var(--cor-texto-claro);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--cor-texto-claro);
+    text-decoration: none;
+}
+
+/* Header e Navegação */
+
+.header {
+    background-color: #1c1c52e3; 
+    padding: 12px;
+    position:sticky;
+    top:0;
+}
+
+.nav-menu {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+}
+
+.nav-list li {
+    margin-left: 10px;
+}
+
+.nav-list a:hover {
+    text-decoration: underline;
+    color: var(--cor-secundaria);
+}
+
+
+/* Seções */
+.section {
+    padding: 30px 40px;
+    border-bottom: none;
+    
+}
+
+.section-title {
+    background-color: var(--cor-fundo-secao);
+    color: var(--cor-texto-claro);
+    text-align: center;
+    padding: 10px 30px 10px 10px;
+    margin-bottom: 40px;
+}
+
+.section-title a {
+    float: right;
+    font-size: 25px;
+    padding-top: 8px;
+}
+
+/* Sobre */
+.sobre-section {
+    background: linear-gradient(to top, var(--cor-principal), var(--cor-fundo-secao), black);
+}
+
+.sobre-content {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    padding: 80px 0;
+}
+
+.profile-img-container {
+    border: 6px solid var(--cor-fundo-secao);
+    border-radius: 50%;
+    overflow: hidden;
+    width: 250px;
+    height: 250px;
+    flex-shrink: 0;
+    box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.5);
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.1);
+}
+
+.profile-text {
+    background-color: var(--cor-fundo-secao); 
+    padding: 20px;
+    border-radius: 8px;
+    flex-grow: 1;
+    box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.5);
+}
+
+.profile-text a {
+    color: var(--cor-secundaria);
+}
+
+
+/* Portfolio */
+
+.portfolio-section {
+    background-color: var(--cor-principal);
+}
+
+.portfolio-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+.portfolio-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 10px;
+}
+
+/* Projeto Lamp */
+.lamp-img-container {
+    border: 4px solid var(--cor-fundo-secao);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    height: 200px;
+    flex-shrink: 0;
+    display: block;
+    object-fit: cover;
+
+}
+.lamp-img {
+    width: 300px;
+    height: 200px;
+    background-image: url('assets/lamp-ap.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.lamp-img:hover {
+    transition: transform 0.4s ease;
+    background-image: url('assets/lamp-ac.gif');
+}
+
+/* Projeto  Carros */
+.carros-img-container {
+    border: 4px solid var(--cor-fundo-secao);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    height: 200px;
+    flex-shrink: 0;
+    display: block;
+    object-fit: cover;
+
+}
+.carros-img {
+    width: 300px;
+    height: 200px;
+    background-image: url('assets/carros.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.carros-img:hover {
+    transition: transform 0.4s ease;
+    background-image: url('assets/carros.gif');
+}
+
+/* Projeto Calculadora */
+.calculadora-img-container {
+    border: 4px solid var(--cor-fundo-secao);
+    border-radius: 10px;
+    overflow: hidden;
+    width: 300px;
+    height: 200px;
+    flex-shrink: 0;
+    display: block;
+    object-fit: cover;
+
+}
+.calculadora-img {
+    width: 300px;
+    height: 200px;
+    background-image: url('assets/calculadora.png');
+    background-size: cover;
+    background-position: center;
+}
+
+.calculadora-img:hover {
+    transition: transform 0.4s ease;
+    background-image: url('assets/calculadora.gif');
+}
+
+.projeto-icons img {
+    padding: 3px 0;
+    width: 35px;
+    height: 40px;
+    margin: 0 5px;;
+}
+/*Configurando texto dos projetos*/
+.projeto-text {
+    background-color: var(--cor-fundo-secao); 
+    padding: 20px;
+    border-radius: 8px;
+    flex-grow: 1;
+    box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.5);
+}
+.projeto-text h3{
+    text-decoration: underline;
+    color: var(--cor-secundaria);
+}
+.projeto-text h4 {
+    font-weight: bold;
+    text-align: right;
+}
+
+.projeto-text a:hover {
+    color: var(--cor-secundaria);
+    text-decoration: underline;
+}
+
+.nav-button {
+    background: none;
+    border: none;
+    color: var(--cor-texto-claro);
+    font-size: 2em;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Skills */
+
+.skills-section {
+    background-color: var(--cor-principal);
+}
+
+.skills-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 0;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.skill-icon {
+    width: 43px;
+    height: 40px;
+    flex-shrink: 0;
+    margin-right: 10px;
+
+/* Ícone de skill */
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.skill-icon img {
+    width: 90%;
+}
+
+/* Barras de progresso */
+
+.progress-bar-container {
+    flex-grow: 1;
+    height: 20px;
+    background-color: var(--cor-texto-claro);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--cor-secundaria);
+}
+
+.progress-bar {
+    height: 100%;
+    background-color: var(--cor-secundaria); 
+    border-radius: 10px 0 0 10px;
+}
+
+.html-progress { width: 90%; }
+.css-progress { width: 80%; }
+.js-progress { width: 60%; }
+.git-progress { width: 80%; }
+.fig-progress { width: 90%; }
+
+
+/* Contato */
+
+.contato-section {
+    background: linear-gradient(to bottom, var(--cor-principal), var(--cor-principal), var(--cor-fundo-secao), black);
+}
+
+.contato-form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--cor-fundo-secao); 
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow: inset 0 0 2px rgba(0, 0, 0, 0.5);
+}
+/*Parte de texto*/
+.contato-form input[type="text"],
+.contato-form input[type="email"],
+.contato-form textarea {
+    padding: 10px;
+    border: 1px solid var(--cor-secundaria);
+    background-color: var(--cor-texto-claro);
+    color: var(--cor-fundo-secao);
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+}
+
+.contato-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+.contato-form input[type="text"],
+.contato-form input[type="email"],
+.contato-form textarea:focus {
+    border: 2px solid var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+
+}
+
+.form-botao {
+    display: flex  ;
+    justify-content: flex-end;
+}
+.form-botao button {
+    padding: 10px 20px;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-texto-claro);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+.form-botao button:hover {
+    background-color: var(--cor-principal);
+}
+
+.localizacao {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: var(--cor-texto-claro) ;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.localizacao  p{
+    padding: 5px;
+    font-size: 15px;
+    color: black;
+}
+.localizacao a {
+    color: var(--cor-principal);
+    font-weight: bold;
+}
+.localizacao a:hover {
+    text-decoration: underline;
+    color: var(--cor-secundaria);
+}
+
+/*Footer*/
+.form-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.footer {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 15px;
+    background-color: black;
+    box-shadow: inset 0 0 2px var(--cor-texto-claro);
+}
